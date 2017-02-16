@@ -1,5 +1,4 @@
-׳׳׳
-
+```
 input {
     rethinkdb {
         host => "10.71.34.101"
@@ -77,5 +76,4 @@ output {
         codec => json_lines
     }
 }
-
-׳׳׳
+```
