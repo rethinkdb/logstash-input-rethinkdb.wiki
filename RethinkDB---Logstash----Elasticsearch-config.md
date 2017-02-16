@@ -76,4 +76,4 @@ output {
         codec => json_lines
     }
 }
-׳׳׳׳
+׳׳׳
